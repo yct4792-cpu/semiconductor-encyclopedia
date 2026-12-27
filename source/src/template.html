@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="both" data-mode="light">
+<head>
+<meta charset="utf-8">
+<title>Semiconductor history, past to future</title>
+<meta name="claude:search" content="A phone-friendly, bilingual English and Chinese guide to semiconductors from 1833 to the roadmaps ahead. It has a timeline, key people, how chips are made, companies, a world map, market charts and forecasts. Also a chip industry history or silicon encyclopedia.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f7fb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Chips">
+<!--PWA-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* layout: sticky title + language, one scrolling column, five bottom tabs */
+:root{--bg:#f5f7fb;--card:#ffffff;--ink:#16203a;--mute:#5b6580;--line:#dbe0ec;--accent:#3a4fd8;--copper:#a9561f;--teal:#0f766e;--soft:#eceffc;
+--f:"IBM Plex Sans",-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--m:"IBM Plex Mono",ui-monospace,monospace;color-scheme:light}
+:root[data-mode="dark"]{--bg:#0f1424;--card:#171e33;--ink:#e8ebf6;--mute:#9aa4c2;--line:#2b3555;--accent:#8c9bff;--copper:#f0a06a;--teal:#4fd1c5;--soft:#222b4a;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--f)}
+body{padding-bottom:110px;overflow-x:hidden}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:env(safe-area-inset-top) 0 0}
+header .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+h1{font-size:17px;margin:0;flex:1 1 150px;line-height:1.25;text-wrap:balance}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.seg{display:flex;gap:4px}.seg button{padding:5px 8px;font-size:13px}
+h2{font-size:21px;margin:22px 0 6px;text-wrap:balance}h3{font-size:16px;margin:20px 0 8px}
+p{margin:4px 0}.mute{color:var(--mute);font-size:13px}
+.zh{display:block}.en{display:block}
+.i .zh,.i .en{display:inline}.i .en+.zh::before{content:" · "}
+[data-lang="zh"] .en,[data-lang="en"] .zh{display:none}
+[data-lang="zh"] .i .en+.zh::before{content:""}
+[data-lang="both"] p .zh,[data-lang="both"] .sub .zh{color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0;scrollbar-width:none}.chips button{white-space:nowrap;font-size:13px;border-radius:99px}
+input[type=search]{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;margin:6px 0}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:16px}
+.ev{position:relative;margin:14px 0}
+.ev::before{content:"";position:absolute;left:-23px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.ev.key::before{background:var(--copper);border-color:var(--copper);width:10px;height:10px;left:-24px}
+.yr{font:500 13px var(--m);color:var(--copper)}
+.ev b,.card b{display:block}.i b,b.i{display:inline}
+.era{font-size:18px;margin:24px 0 4px}
+.tag{font:500 11px var(--m);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--mute);white-space:nowrap}
+.tree{list-style:none;padding:0;margin:0}.tree .tree{margin-left:10px;border-left:2px solid var(--line);padding-left:10px}
+.node{display:inline-block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:4px 10px;margin:4px 0}
+.node b{font-size:14px}.node span{font-size:12px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.grid .card{margin:0;min-width:0}
+svg{display:block;max-width:100%;height:auto}svg text{fill:var(--ink);font-family:var(--f)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--line);padding:7px 8px 7px 0;text-align:left;vertical-align:top}
+ol.flow{list-style:none;padding:0;counter-reset:s}ol.flow li{counter-increment:s}ol.flow li::before{content:counter(s);font:500 13px var(--m);color:var(--accent)}
+.bar{display:grid;grid-template-columns:104px 1fr 46px;gap:8px;align-items:center;font-size:13px;margin:5px 0}.bar i{display:block;height:12px;border-radius:3px;background:var(--accent)}.bar span:last-child{text-align:right;font-family:var(--m)}
+.bar.f i{background:repeating-linear-gradient(45deg,var(--copper) 0 4px,transparent 4px 7px)}
+.pin{cursor:pointer}.pin circle{fill:var(--copper);stroke:var(--card);stroke-width:2.5}.pin.on circle{fill:var(--accent)}
+.road{display:flex;gap:8px;overflow-x:auto}.road div{flex:0 0 auto;min-width:92px;border-top:3px solid var(--teal);padding-top:4px}
+a{color:var(--accent)}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 56px calc(14px + env(safe-area-inset-bottom)) 4px}
+nav button{flex:1;min-width:0;border:0;background:none;padding:4px 0;font-size:12px;line-height:1.2;color:var(--mute)}
+nav button .ic{display:block;font:500 17px var(--m);margin-bottom:2px}
+nav button[aria-selected="true"]{color:var(--accent);background:var(--soft)}
+nav button .zh,nav button .en{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav .en{font-size:10.5px}[data-lang="en"] nav .en{font-size:12px}
+section[hidden],.ev[hidden],h3[hidden]{display:none}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1><span class="en">Semiconductors</span><span class="zh">半导体全史</span></h1>
+<div class="seg" role="group" aria-label="Language"><button data-l="zh">中</button><button data-l="both">中+EN</button><button data-l="en">EN</button></div>
+<button id="mode" aria-label="Light or dark">◐</button>
+</div></header>
+<main class="wrap">
+<section id="history"></section><section id="people" hidden></section><section id="tech" hidden></section><section id="industry" hidden></section><section id="ahead" hidden></section>
+</main>
+<nav role="tablist">
+<button role="tab" data-t="history" aria-selected="true"><span class="ic">⏱</span><span class="zh">历史</span><span class="en">History</span></button>
+<button role="tab" data-t="people" aria-selected="false"><span class="ic">◉</span><span class="zh">人物</span><span class="en">People</span></button>
+<button role="tab" data-t="tech" aria-selected="false"><span class="ic">▦</span><span class="zh">技术</span><span class="en">Tech</span></button>
+<button role="tab" data-t="industry" aria-selected="false"><span class="ic">⌂</span><span class="zh">产业</span><span class="en">Industry</span></button>
+<button role="tab" data-t="ahead" aria-selected="false"><span class="ic">→</span><span class="zh">未来</span><span class="en">Ahead</span></button>
+</nav>
+<script>
+const LAND="__LAND__";
+__CONTENT__
+(function(){
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const t=p=>`<span class="en">${esc(p[0])}</span><span class="zh">${esc(p[1])}</span>`;
+const ti=p=>`<span class="i">${t(p)}</span>`;
+const h2=(a,b)=>`<h2>${ti([a,b])}</h2>`, h3=(a,b)=>`<h3>${ti([a,b])}</h3>`;
+const note=(a,b)=>`<div class="mute">${t([a,b])}</div>`;
+const card=(title,body,extra)=>`<div class="card"><b>${title}</b>${extra||""}${body}</div>`;
+
+/* History */
+const counts=[["1971","4004",2.3e3,"2,300"],["1978","8086",2.9e4,"29 K"],["1985","386",2.75e5,"275 K"],["1993","Pentium",3.1e6,"3.1 M"],["2000","Pentium 4",4.2e7,"42 M"],["2006","Core 2 Duo",2.91e8,"291 M"],["2020","Apple M1",1.6e10,"16 B"],["2024","Nvidia B200",2.08e11,"208 B"]];
+let h=h2("Timeline","时间线")+`<div class="card"><b>${ti(["Transistors on one chip","单颗芯片的晶体管数"])}</b>${note("Log scale: each step right is ten times more. Approximate; B200 is two dies in one package.","对数刻度：每向右一格是10倍。为约数；B200是一个封装内两颗裸片。")}`+
+counts.map(c=>`<div class="bar"><span>${c[0]} ${c[1]}</span><span><i style="width:${(Math.log10(c[2])-2)/9.4*100}%"></i></span><span>${c[3]}</span></div>`).join("")+`</div>`;
+h+=`<div class="chips" id="eras"><button data-e="all" aria-pressed="true">${ti(["All","全部"])}</button>`+D.eras.map(e=>`<button data-e="${e[0]}" aria-pressed="false">${e[1]}</button>`).join("")+`</div>`;
+h+=`<input type="search" id="q" aria-label="Search the timeline" placeholder="Search 搜索: Intel, TSMC, 台积电…">`+note("Copper dots mark turning points.","铜色圆点是关键节点。")+`<p id="none" class="mute" hidden>${ti(["No event matches.","没有匹配的事件。"])}</p>`;
+h+=D.eras.map(e=>`<div class="eraBlock" data-e="${e[0]}"><h3 class="era">${ti(e[2])} <span class="tag">${e[1]}</span></h3><div class="tl">`+e[3].map(v=>`<div class="ev${v[3]?" key":""}"><div class="yr">${v[0]}</div><b>${t(v[1])}</b><p>${t(v[2])}</p></div>`).join("")+`</div></div>`).join("");
+$("history").innerHTML=h;
+let era="all";
+function filter(){const q=$("q").value.trim().toLowerCase();let n=0;
+ document.querySelectorAll(".eraBlock").forEach(b=>{let k=0;b.querySelectorAll(".ev").forEach(ev=>{const show=!q||ev.textContent.toLowerCase().includes(q);ev.hidden=!show;if(show)k++});const on=(era==="all"||b.dataset.e===era)&&k>0;b.style.display=on?"":"none";if(on)n+=k});$("none").hidden=n>0}
+$("q").addEventListener("input",filter);
+$("eras").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;era=b.dataset.e;$("eras").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));filter()});
+
+/* People */
+const tree=n=>`<li><div class="node"><b>${n[0]}</b><span>${t(n[1])}</span></div>${n[2]&&n[2].length?`<ul class="tree">${n[2].map(tree).join("")}</ul>`:""}</li>`;
+$("people").innerHTML=h2("Who came from whom","谁从哪里来")+note("Lines show people, licences or spin-offs moving from one firm to the next. Not ownership.","连线表示人员、专利授权或分拆的传承，不代表持股。")+`<ul class="tree">${tree(D.tree)}</ul>`+
+h2("Key people","关键人物")+D.people.map(p=>`<div class="card"><b>${p[0]} · ${p[1]}</b><span class="tag">${p[2]}</span><p>${t(p[3])}</p></div>`).join("");
+
+/* Tech */
+const shape=k=>{const S=`<rect x="4" y="62" width="112" height="18" fill="var(--line)"/>`,G="var(--accent)",C="var(--copper)";
+ if(k==="planar")return S+`<rect x="18" y="52" width="84" height="10" fill="${C}"/><rect x="42" y="32" width="36" height="20" fill="${G}"/>`;
+ if(k==="fin")return S+`<rect x="32" y="22" width="56" height="40" fill="${G}"/><rect x="54" y="34" width="12" height="28" fill="${C}"/>`;
+ if(k==="gaa")return S+`<rect x="32" y="12" width="56" height="50" fill="${G}"/>`+[20,34,48].map(y=>`<rect x="42" y="${y}" width="36" height="7" fill="${C}"/>`).join("");
+ return S+`<rect x="32" y="2" width="56" height="60" fill="${G}"/>`+[8,18].map(y=>`<rect x="42" y="${y}" width="36" height="6" fill="var(--teal)"/>`).join("")+[38,48].map(y=>`<rect x="42" y="${y}" width="36" height="6" fill="${C}"/>`).join("")};
+$("tech").innerHTML=h2("How it works","原理")+D.basics.map(b=>card(t(b[0]),`<p>${t(b[1])}</p>`)).join("")+
+h2("Transistor shapes","晶体管结构演进")+note("Cross-section sketches. Blue is the gate, copper or teal the channel.","截面示意：蓝色为栅极，铜色或青色为沟道。")+`<div class="grid">`+D.shapes.map(s=>`<div class="card"><svg viewBox="0 0 120 82" role="img" aria-label="${s[1][0]}">${shape(s[0])}</svg><b>${t(s[1])}</b><span class="tag">${s[2][0]} ${s[2][1]}</span><p>${t(s[3])}</p></div>`).join("")+`</div>`+
+h2("How a chip is made","芯片怎么造")+`<ol class="flow">`+D.flow.map(f=>`<li class="card"><b class="i">${ti(f[0])}</b><p>${t(f[1])}</p><div class="mute">${f[2]}</div></li>`).join("")+`</ol>`+
+h2("Lithography light","光刻光源演进")+`<div class="scroll"><table><tr><th>${ti(["Tool","类型"])}</th><th>${ti(["Wavelength","波长"])}</th><th>${ti(["Era","年代"])}</th></tr>`+D.litho.map(l=>`<tr><td>${l[0]}</td><td>${l[1]}</td><td>${l[2]}</td></tr>`).join("")+`</table></div>`+
+h2("Materials","材料")+D.materials.map(m=>card(typeof m[0]==="string"?m[0]:ti(m[0]),`<p>${t(m[1])}</p>`)).join("")+
+h2("Chip types","芯片种类")+`<div class="grid">`+D.types.map(x=>card(ti(x[0]),`<p>${t(x[1])}</p>`)).join("")+`</div>`;
+
+/* Industry */
+const X=l=>(l+180)*2, Y=a=>(78-a)*2;
+let ind=h2("World map","全球地图")+note("Tap a dot or a name.","点圆点或名称查看。")+`<div class="card" style="padding:6px"><svg id="map" viewBox="30 20 690 210" role="img" aria-label="Map of chip hubs"><path d="${LAND}" fill="var(--line)"/>`+D.hubs.map((p,i)=>`<g class="pin" data-i="${i}"><circle cx="${X(p[2])}" cy="${Y(p[1])}" r="8"><title>${p[0]}</title></circle></g>`).join("")+`</svg></div><div class="card" id="hub" aria-live="polite"></div><div class="chips">`+D.hubs.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join("")+`</div>`;
+ind+=h2("The supply chain","产业链")+note("From design tools at the top to customers at the bottom.","从上游设计工具到下游客户。")+D.layers.map((l,i)=>`<div class="card"><b class="i">${i+1}. ${ti(l[0])}</b><p>${l[1]}</p><div class="mute">${t(l[2])}</div></div>`).join("");
+ind+=h2("Foundry share, July to September 2026","代工市占(2026年第三季)")+note("Share of top-ten foundry revenue, TrendForce. Outsourced manufacturing only.","TrendForce：十大代工厂营收占比，仅计代工。")+D.share.map(s=>`<div class="bar"><span>${s[0]}</span><span><i style="width:${s[1]}%"></i></span><span>${s[1]}%</span></div>`).join("");
+ind+=h2("Companies","主要公司")+`<div class="chips" id="models">`+["All","Foundry","Fabless","IDM","Memory","Equipment","IP"].map((m,i)=>`<button data-m="${m}" aria-pressed="${!i}">${m}</button>`).join("")+`</div><div id="cos">`+D.cos.map(c=>`<div class="card" data-m="${c[3]}"><b>${c[0]}</b><span class="tag">${c[1]}</span> <span class="tag">${c[2]}</span> <span class="tag">${c[3]}</span><p>${t(c[4])}</p></div>`).join("")+`</div>`;
+ind+=h2("Policy and geography","政策与地缘")+D.policy.map(p=>card(ti(p[0]),`<p>${t(p[1])}</p>`)).join("");
+ind+=h2("Penang and Malaysia","槟城与马来西亚")+card(ti(["From 1972 to advanced packaging","从1972年到先进封装"]),`<p>${t(["Intel's Penang plant of 1972 helped start the local industry; Penang and Kulim are now a major back-end hub. Intel's new Penang packaging plant began operating in 2026, with an official opening reported for January 2027.","1972年英特尔槟城厂开启本地产业，如今槟城与居林是重要后道基地。英特尔新的槟城先进封装厂2026年开始运作，据报2027年1月正式启用。"])}</p>`);
+$("industry").innerHTML=ind;
+function hub(i){const p=D.hubs[i];$("hub").innerHTML=`<b>${p[0]}</b><p>${t(p[3])}</p>`;document.querySelectorAll("#map .pin").forEach(g=>g.classList.toggle("on",g.dataset.i==i))}
+$("industry").addEventListener("click",e=>{const i=e.target.closest("[data-i]");if(i)hub(i.dataset.i);const m=e.target.closest("#models button");if(m){$("models").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===m));$("cos").querySelectorAll("[data-m]").forEach(c=>c.style.display=m.dataset.m==="All"||c.dataset.m.includes(m.dataset.m)?"":"none")}});
+hub(13);
+
+/* Ahead */
+const max=2599;
+let a=h2("Market size and cycles","市场规模与周期")+note("World chip sales, US$ billion. Before 2025: approximate, from my background knowledge. 2025: WSTS. Striped bars: WSTS forecasts.","全球芯片销售额(十亿美元)。2025年以前为约数，凭已有知识；2025年为WSTS数据；斜纹为WSTS预测。")+
+D.market.map(m=>`<div class="bar${m[2]==="f"?" f":""}"><span>${m[0]}${m[2]==="f"?" forecast":m[2]==="a"?" ≈":""}</span><span><i style="width:${m[1]/max*100}%"></i></span><span>${m[1]}</span></div>`).join("")+
+h3("Downturns","下行周期")+D.cycles.map(c=>`<p><span class="yr">${c[0]}</span> ${ti(c[1])}</p>`).join("")+
+h3("By product, US$ billion (WSTS, autumn 2026)","分产品(十亿美元，WSTS 2026秋季)")+`<div class="scroll"><table><tr><th>${ti(["Product","产品"])}</th><th>2025</th><th>2026 F</th><th>2027 F</th></tr>`+D.cats.map(c=>`<tr><td>${t(c[0])}</td><td>${c[1]}</td><td>${c[2]}</td><td>${c[3]}</td></tr>`).join("")+`</table></div>`+
+note("Much of the jump comes from memory, where prices rose sharply. F = forecast.","大部分增长来自存储涨价。F为预测。")+
+card(ti(["Fab equipment (SEMI forecast, Dec 2026)","设备销售(SEMI 2026年12月预测)"]),`<p>2025: $135B · 2026 F: $182B · 2027 F: $240B · 2028 F: $279B</p>`);
+a+=h2("Company roadmaps","各家制程路线图")+note("Plans and forecasts, which often slip. *Samsung's 2029 date is from 2025 reports and was not re-checked.","均为计划/预测，经常推迟。*三星2029年的时间来自2025年报道，本次未复核。")+D.road.map(r=>`<div class="card"><b>${r[0]}</b><div class="road">`+r[1].map(x=>`<div><span class="yr">${x[0]}</span><br>${x[1]}</div>`).join("")+`</div></div>`).join("");
+a+=h3("Far roadmap (imec research institute)","远期路线(imec研究机构)")+note("Forecast. Years mark when development is expected to finish, not mass production.","预测。年份指研发完成时间，不是量产。")+`<div class="scroll"><table><tr><th>${ti(["Year","年份"])}</th><th>${ti(["Node","节点"])}</th><th>${ti(["Transistor","晶体管"])}</th></tr>`+D.imec.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")+`</table></div>`;
+a+=h2("Technologies to watch","值得关注的技术")+note("Timing is an estimate, not a promise.","时间为估计。")+D.next.map(n=>card(ti(n[0]),`<p>${t(n[2])}</p>`,`<span class="tag">${n[1][0]} ${n[1][0]===n[1][1]?"":n[1][1]}</span>`)).join("");
+a+=h2("Open questions","未定问题")+D.watch.map(w=>card(t(w[0]),`<p>${t(w[1])}</p>`)).join("");
+a+=h2("What was checked","核查情况")+
+card(ti(["Checked on the web, 27 Dec 2026","2026年12月27日网上核查"]),`<p>${t(["Market and equipment forecasts, foundry share, TSMC, Intel and Rapidus plans, the imec roadmap, the memory outlook, the truce, export bill and tariff, High-NA EUV, and the Penang plant. Several come from news summaries rather than the original release.","市场与设备预测、代工市占、台积电/英特尔/Rapidus计划、imec路线、存储展望、休战与出口法案、关税、High-NA EUV、槟城厂。部分来自媒体转述而非原始公告。"])}</p>`)+
+card(ti(["Not re-checked","未复核"]),`<p>${t(["History before 2025, people, company founding years, market figures before 2025, transistor counts, the technology explanations and most company descriptions rest on well-established background knowledge. China's EUV progress is unproven. Intel has not named its first outside 18A customer. Intel 14A dates differ between sources.","2025年以前的历史、人物、公司成立年份、2025年以前的市场数据、晶体管数、技术讲解和多数公司介绍基于公认的背景知识。中国EUV进展未经证实。英特尔未公布首个18A外部客户。各来源的14A时间不一致。"])}</p>`)+
+card(ti(["Sources","来源"]),D.sources.map(s=>`<p><a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a></p>`).join(""))+
+note("Public information only. Nothing here is inside knowledge of any company or investment advice.","仅使用公开信息，不含任何公司内部信息，也不构成投资建议。");
+$("ahead").innerHTML=a;
+
+/* shell */
+const root=document.documentElement,store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+function lang(l){root.dataset.lang=l;document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));store.set("chip-lang",l);setTimeout(()=>dispatchEvent(new Event("resize")),0)}
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>lang(b.dataset.l));lang(store.get("chip-lang")||"both");
+function mode(m){root.dataset.mode=m;store.set("chip-mode",m)}
+$("mode").onclick=()=>mode(root.dataset.mode==="dark"?"light":"dark");mode(store.get("chip-mode")==="dark"?"dark":"light");
+function tab(n,scroll){document.querySelectorAll("main section").forEach(s=>s.hidden=s.id!==n);document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===n));if(scroll)scrollTo({top:0,behavior:"instant"});store.set("chip-tab",n)}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab(b.dataset.t,true);try{history.replaceState(null,"","#"+b.dataset.t)}catch(e){}});
+const start=(location.hash||"").slice(1)||store.get("chip-tab");if(start&&$(start)&&$(start).tagName==="SECTION")tab(start);
+
+/* keep the tab bar clear of floating toolbars */
+const nav=document.querySelector("nav");
+function fix(){nav.style.paddingBottom="";let lift=0;nav.querySelectorAll("button").forEach(l=>{const b=l.getBoundingClientRect();[[b.left+b.width/2,b.top+b.height/2],[b.left+6,b.top+6],[b.right-6,b.top+6]].forEach(pt=>{const el=document.elementFromPoint(pt[0],pt[1]);if(el&&!nav.contains(el)&&el!==document.body&&el!==root){const o=el.getBoundingClientRect();if(o.height<innerHeight*.5)lift=Math.max(lift,innerHeight-o.top+8)}})});lift=Math.min(lift,180);if(lift)nav.style.paddingBottom=`calc(${lift}px + env(safe-area-inset-bottom))`;document.body.style.paddingBottom=(nav.offsetHeight+16)+"px"}
+addEventListener("load",fix);addEventListener("resize",fix);[600,1500,3000,6000].forEach(x=>setTimeout(fix,x));
+})();
+</script>
+<!--SW-->
+</body>
+</html>

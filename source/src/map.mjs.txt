@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const t = await import('/home/user/semi/pkg/topojson-client-3.1.0/package/dist/topojson-client.js');
+const feature = t.feature || t.default.feature;
+const topo = JSON.parse(fs.readFileSync('/home/user/semi/pkg/world-atlas-2.0.2/package/land-110m.json'));
+const f = feature(topo, topo.objects.land);
+const feats = f.features || [f];
+let d='';
+const X=l=>((l+180)*2).toFixed(1), Y=a=>((78-a)*2).toFixed(1);
+for (const ft of feats){const g=ft.geometry;const polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;
+ for(const p of polys)for(const r0 of p){ if(r0.every(c=>c[1]<-58))continue; let prev=r0[0][0]; const r=r0.map(c=>{let l=c[0];while(l-prev>180)l-=360;while(l-prev<-180)l+=360;prev=l;return [l,c[1]]}); const m=r.reduce((a,c)=>a+c[0],0)/r.length, k=m<-180?360:m>180?-360:0; if(k)r.forEach(c=>c[0]+=k); d+='M'+r.map(c=>X(c[0])+' '+Y(c[1])).join('L')+'Z';}}
+fs.writeFileSync('/mnt/project-files/semiconductor-history/src/land.txt',d);
+console.log(d.length, feats.length);
