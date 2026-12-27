@@ -836,7 +836,7 @@ const overview=`<section class="view" id="v-home" style="--c:var(--top2)">
 <section class="view" id="v-search"><h2>${L('Search the book','全书搜索')}</h2><div class="tools"><input type="search" id="q" placeholder="Search 搜索: MOSFET, 光刻, HBM, TSMC…" aria-label="Search"></div><div class="small" id="qn"></div><div id="hits"></div></section>`;
 const levelBar=()=>`<div class="levels">${[[0,['All levels','全部']],[1,LV[1]],[2,LV[2]],[3,LV[3]]].map(l=>`<button type="button" class="chip" data-level="${l[0]}" aria-pressed="${l[0]===0}">${I(l[1])}</button>`).join('')}</div>`;
 main.innerHTML=overview+CHAPTERS.map((c,i)=>`<section class="view" id="v-${c.id}" style="--c:${c.color}">
-<div class="chaphead"><div class="chapnum">${i<8?'CHAPTER '+(i+1):'APPENDIX'}</div><h2>${L(c.title[0],c.title[1])}</h2><p class="lead">${L(c.intro[0],c.intro[1])}</p></div>
+<div class="chaphead"><div class="chapnum">${i<10?'CHAPTER '+(i+1):'APPENDIX'}</div><h2>${L(c.title[0],c.title[1])}</h2><p class="lead">${L(c.intro[0],c.intro[1])}</p></div>
 ${readable.includes(c)?levelBar():''}
 <div class="chips">${c.secs.map(s=>`<button type="button" class="chip" data-jump="s-${c.id}-${s.id}">${I(s.title)}</button>`).join('')}</div>
 ${c.secs.map(s=>`<article class="sec" id="s-${c.id}-${s.id}" data-lv="${s.lv}"><span class="lv">${I(LV[s.lv])}</span><h3>${I(s.title)}</h3>${s.html}</article>`).join('')}
